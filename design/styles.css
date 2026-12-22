@@ -1076,16 +1076,6 @@ img {
   color: var(--color-cream-muted);
 }
 
-.footer-discovery {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 16px;
-}
-
-.footer-discovery a:hover {
-  color: var(--color-cream);
-}
-
 /* Révélation au défilement (once: true, brioUp) */
 .reveal {
   opacity: 0;
