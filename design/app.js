@@ -210,8 +210,8 @@ const WHY_ITEMS = [
         // Mode Showcase éditorial (Desktop : canette à 47% ; Mobile : canette chevauchant le bas droit de la carte fruit)
         if (d === 0) {
           x = isMobile ? vw * 0.22 : -vw * 0.03;
-          y = isMobile ? -95 : 0;
-          scale = isMobile ? 0.92 : 1.02;
+          y = isMobile ? -Math.min(95, window.innerHeight * 0.12) : 0;
+          scale = isMobile ? 0.9 : 1.02;
           rot = -5;
           opacity = 1;
           z = 6;
@@ -341,7 +341,7 @@ const WHY_ITEMS = [
           activeCan.style.setProperty('--can-rot', rz.toFixed(2));
         }
         if (heroFruitCard) {
-          const clipTop = Math.max(0, (1 - Math.min(1, local * 1.9)) * 100);
+          const clipTop = Math.max(0, (1 - Math.min(1, local * 4.2)) * 100);
           const fScale = 1.08 - local * 0.08;
           heroFruitCard.style.setProperty('--fruit-clip', `${clipTop.toFixed(2)}%`);
           heroFruitCard.style.setProperty('--fruit-scale', fScale.toFixed(4));
