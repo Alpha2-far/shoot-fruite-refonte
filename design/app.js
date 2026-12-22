@@ -302,7 +302,25 @@ const WHY_ITEMS = [
     }
   }, { passive: true });
 
-  // Liaison au scroll amortie (lerp) pour reproduire la lenteur et la fluidité exactes de Brio (1125px / parfum)
+  // Autoplay du carrousel éventail à scrollY = 0 (mesuré sur Brio : ~3.2s, pause si Showcase ou reduced-motion)
+  const prefersReduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  let autoplayTimer = null;
+  let isHoveringHero = false;
+
+  function startAutoplay() {
+    if (prefersReduced || autoplayTimer) return;
+    autoplayTimer = setInterval(() => {
+      if (!isShowcase && !isHoveringHero && document.visibilityState === 'visible' && Date.now() - lastManualClickAt > 3500) {
+        setFlavour(currentIdx + 1);
+      }
+    }, 3200);
+  }
+
+  heroSticky.addEventListener('mouseenter', () => { isHoveringHero = true; });
+  heroSticky.addEventListener('mouseleave', () => { isHoveringHero = false; });
+  startAutoplay();
+
+  // Liaison au scroll amortie (lerp) — transition progressive éventail → Showcase, réversible haut/bas
   let targetProgress = 0;
   let smoothProgress = 0;
   let rafId = null;
@@ -310,14 +328,14 @@ const WHY_ITEMS = [
   function stepScroll() {
     rafId = null;
 
-    smoothProgress += (targetProgress - smoothProgress) * 0.14;
+    smoothProgress += (targetProgress - smoothProgress) * 0.18;
     if (Math.abs(targetProgress - smoothProgress) > 0.0004) {
       rafId = requestAnimationFrame(stepScroll);
     } else {
       smoothProgress = targetProgress;
     }
 
-    const nextShowcase = smoothProgress > 0.06;
+    const nextShowcase = smoothProgress > 0.045;
     if (nextShowcase !== isShowcase) {
       isShowcase = nextShowcase;
       heroSticky.classList.toggle('is-showcase', isShowcase);
@@ -325,8 +343,8 @@ const WHY_ITEMS = [
     }
 
     if (Date.now() - lastManualClickAt > 800) {
-      if (smoothProgress > 0.06) {
-        const norm = (smoothProgress - 0.06) / 0.94;
+      if (smoothProgress > 0.045) {
+        const norm = (smoothProgress - 0.045) / 0.955;
         const exact = norm * N;
         const idx = Math.min(N - 1, Math.floor(exact));
         const local = Math.min(1, Math.max(0, exact - idx));
@@ -347,7 +365,6 @@ const WHY_ITEMS = [
           heroFruitCard.style.setProperty('--fruit-scale', fScale.toFixed(4));
         }
       } else {
-        if (currentIdx !== 0 && !isShowcase) setFlavour(0);
         if (heroFruitCard) heroFruitCard.style.setProperty('--fruit-clip', '100%');
       }
     }

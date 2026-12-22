@@ -49,7 +49,7 @@
   - Titre `h2` : **`144px`**, `font-weight: 800`, `line-height: 0.88`, `letter-spacing: -0.045em`.
   - Paragraphe : `margin-top: 22px`.
   - 3 badges pilules + indicateur `Faites défiler pour goûter`.
-- **État 1 — Éventail (`scrollY = 0`)** : 5 canettes visibles en arc (`drop-shadow` doux), accroche à gauche, sélecteur central (`← nom 01 / 08 →` + pastilles), CTA à droite.
+- **État 1 — Éventail (`scrollY = 0`)** : 5 canettes (3 sur mobile) en arc, **autoplay toutes les `3.2s`** (mesuré sur Brio : `~3.0–3.2s`), mis en pause au survol/interaction manuelle ou en mode Showcase, et repris automatiquement en remontant en haut (`scrollY = 0`). Désactivé sous `prefers-reduced-motion: reduce`.
 - **Défilement haut → bas / bas → haut** : **réversible en continu** dans les deux sens selon `scrollY`, avec amortissement (`lerp`) pour garder exactement le rythme posé de Brio.
 
 ### C. Sections narratives et blocs (`#why`, `Statement`, `#range`, `#faq`, `#newsletter`, `Footer`)
