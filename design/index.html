@@ -1,0 +1,383 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Shoot Fruité — Jus 100 % naturels sans sucre ajouté à Cotonou, Bénin</title>
+  <meta name="description" content="Shoot Fruité : gamme de 8 jus naturels en canette transparente produits au Bénin. 100 % naturel, sans sucre ajouté, sans conservateur. Commande WhatsApp et boutique à Akpakpa, Cotonou.">
+  <link rel="icon" type="image/png" href="assets/logo-shoot-fruite.png">
+  <link rel="alternate" type="application/rss+xml" title="Shoot Fruité — Actualités et saveurs" href="rss.xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,500;12..96,600;12..96,700;12..96,800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": ["LocalBusiness", "BeverageStore"],
+    "name": "Shoot Fruité",
+    "alternateName": ["ShootFruité", "Shoot Fruité", "Shoot Fruité Bénin"],
+    "disambiguatingDescription": "Marque béninoise de jus de fruits 100 % naturels en canettes transparentes, sans sucre ajouté ni conservateur, avec boutique à Akpakpa, Cotonou.",
+    "url": "https://shoot-fruite.vercel.app/",
+    "image": "assets/logo-shoot-fruite.png",
+    "telephone": "+2290190562946",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "Akpakpa",
+      "addressLocality": "Cotonou",
+      "addressCountry": "BJ"
+    },
+    "hasMap": "https://www.google.com/maps/search/?api=1&query=Akpakpa+Cotonou+Benin",
+    "sameAs": [
+      "https://www.instagram.com/shootfruite",
+      "https://www.tiktok.com/@shoot.fruit4"
+    ]
+  }
+  </script>
+</head>
+<body>
+
+  <header class="nav-wrapper">
+    <nav class="nav-bar" aria-label="Navigation principale">
+      <div class="nav-left">
+        <a class="nav-link" href="#range">La gamme</a>
+        <a class="nav-link" href="#why">Pourquoi Shoot Fruité</a>
+        <a class="nav-link" href="#faq">FAQ</a>
+        <a class="nav-link" href="#commander">Boutique</a>
+      </div>
+      <a class="nav-center" href="#flavours" aria-label="Shoot Fruité accueil">
+        <img class="nav-logo" src="assets/logo-shoot-fruite.png" alt="Shoot Fruité" width="120" height="38">
+      </a>
+      <div class="nav-right">
+        <a class="btn-pill btn-primary" href="#commander">Commander</a>
+        <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="mobile-menu">Menu</button>
+      </div>
+    </nav>
+  </header>
+
+  <div id="mobile-menu" class="mobile-menu" aria-hidden="true">
+    <div class="mobile-menu-links">
+      <a class="mobile-menu-link" href="#range">La gamme</a>
+      <a class="mobile-menu-link" href="#why">Pourquoi Shoot Fruité</a>
+      <a class="mobile-menu-link" href="#faq">FAQ</a>
+      <a class="mobile-menu-link" href="#commander">Boutique Akpakpa</a>
+    </div>
+    <a class="btn-pill btn-primary btn-primary--lg" href="https://wa.me/2290190562946?text=Bonjour%20Shoot%20Fruit%C3%A9%2C%20je%20souhaite%20commander." target="_blank" rel="noopener">Commander sur WhatsApp →</a>
+  </div>
+
+  <main>
+    <!-- Hero interactif (8 parfums — carrousel éventail + showcase au scroll) -->
+    <section id="flavours" class="hero-track" aria-label="Découvrir les huit parfums Shoot Fruité">
+      <div class="hero-sticky" id="hero-sticky">
+        <div class="hero-stage" id="hero-stage" aria-live="polite">
+          <!-- Les 8 canettes sont générées en JS pour glisser/tourner fluidement en continu -->
+        </div>
+
+        <!-- Panneau Showcase éditorial qui apparaît au défilement (comme Brio) -->
+        <div class="hero-showcase-info" id="hero-showcase-info">
+          <p class="hero-showcase-eyebrow" id="showcase-eyebrow">01 / 08 — AU GINGEMBRE</p>
+          <h2 class="hero-showcase-title" id="showcase-title">ananas</h2>
+          <p class="hero-showcase-desc" id="showcase-desc">Ananas pressé au Bénin relevé d'une touche de gingembre frais. Frais, franc, sans sucre ajouté.</p>
+          <div class="hero-showcase-badges">
+            <span class="hero-badge">100 % naturel</span>
+            <span class="hero-badge">0 g sucre ajouté</span>
+            <span class="hero-badge">Produit au Bénin</span>
+          </div>
+        </div>
+
+        <!-- Carte photo du fruit révélée par clip-path (valeurs exactes Brio) -->
+        <div class="hero-fruit-card" id="hero-fruit-card" aria-hidden="true">
+          <img id="hero-fruit-img" src="assets/fruit-ananas-gingembre.png" alt="Ananas frais et gingembre">
+        </div>
+
+        <p class="hero-scroll-hint">Faites défiler pour goûter ↓</p>
+
+        <div class="hero-side-dots" id="hero-side-dots" aria-label="Navigation verticale des parfums"></div>
+
+        <div class="hero-bottom">
+          <div class="hero-tagline">
+            <h1 class="hero-brand-h1">Shoot Fruité : jus 100 % naturel, rien d'autre.</h1>
+          </div>
+
+          <div class="hero-switcher">
+            <button class="icon-circle" id="hero-prev" type="button" aria-label="Parfum précédent">←</button>
+            <div class="hero-meta">
+              <h2 class="hero-flavour-name" id="hero-name">ananas</h2>
+              <p class="hero-flavour-sub" id="hero-sub">01 / 08 · au gingembre</p>
+              <div class="hero-dots" id="hero-dots" role="tablist" aria-label="Choisir un parfum"></div>
+            </div>
+            <button class="icon-circle" id="hero-next" type="button" aria-label="Parfum suivant">→</button>
+          </div>
+
+          <div class="hero-cta-wrap">
+            <a class="btn-pill btn-primary btn-primary--lg" href="#range">Découvrir la gamme ↓</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Pourquoi Shoot Fruité -->
+    <section id="why" class="section">
+      <div class="container why-grid">
+        <div class="why-left reveal">
+          <p class="eyebrow" id="why-eyebrow">POURQUOI SHOOT FRUITÉ · 01 / 04</p>
+          <h2 class="display-lg" id="why-title">0 g<br>sucre ajouté</h2>
+          <p class="lead" id="why-desc">Chaque touche sucrée vient uniquement du fruit. Pas de sirop, pas de conservateur, rien à cacher derrière une canette opaque.</p>
+          <div class="why-pills" role="tablist" aria-label="Engagements Shoot Fruité">
+            <button class="why-pill is-active" type="button" data-why="0">01 · 0 g sucre ajouté</button>
+            <button class="why-pill" type="button" data-why="1">02 · 0 conservateur</button>
+            <button class="why-pill" type="button" data-why="2">03 · Canette transparente</button>
+            <button class="why-pill" type="button" data-why="3">04 · Produit au Bénin</button>
+          </div>
+        </div>
+        <div class="why-visual reveal" id="why-visual">
+          <img id="why-img" src="assets/can-passion-cutout.png" alt="Canette Shoot Fruité Fruit de la Passion">
+        </div>
+      </div>
+    </section>
+
+    <!-- Statement (fidèle à "just fruit & bubbles." de Brio) -->
+    <section class="statement-section" id="statement">
+      <div class="statement-stage reveal">
+        <h2 class="statement-giant" aria-label="Le fruit et rien d'autre.">
+          <span class="statement-line statement-line--light">le fruit</span>
+          <span class="statement-line statement-line--amber">&amp; rien d’autre.</span>
+        </h2>
+        <img class="statement-can" id="statement-can" src="assets/can-passion-cutout.png" alt="Canette Shoot Fruité Fruit de la Passion">
+      </div>
+      <p class="statement-caption">Jus de fruits pressés au Bénin, zéro sucre ajouté, zéro conservateur. C’est toute la liste.</p>
+    </section>
+
+    <!-- La gamme (#range) -->
+    <section id="range" class="section">
+      <div class="container">
+        <div class="range-head reveal">
+          <div class="range-head-title">
+            <p class="eyebrow">LA GAMME</p>
+            <h2 class="display-lg">Huit parfums, zéro sucre ajouté.</h2>
+          </div>
+          <p class="lead range-head-sub">Chaque canette contient le fruit, rien d'autre. Choisissez votre couleur pour commander.</p>
+        </div>
+
+        <div class="range-grid">
+          <a class="flavour-card reveal" href="#commander" data-flavour="Ananas" style="--card-bg: #F4D23C; --card-ink: #3D2F00;">
+            <img src="assets/can-ananas-cutout.png" alt="Canette Shoot Fruité Ananas">
+            <div class="flavour-card-meta">
+              <h3 class="flavour-card-title">Ananas</h3>
+              <p class="flavour-card-sub">100 % pur jus</p>
+            </div>
+          </a>
+
+          <a class="flavour-card reveal" href="#commander" data-flavour="Fruit de la Passion" style="--card-bg: #F7A41D; --card-ink: #4A2600;">
+            <img src="assets/can-passion-cutout.png" alt="Canette Shoot Fruité Fruit de la Passion">
+            <div class="flavour-card-meta">
+              <h3 class="flavour-card-title">Fruit de la Passion</h3>
+              <p class="flavour-card-sub">Acidulé &amp; intense</p>
+            </div>
+          </a>
+
+          <a class="flavour-card reveal" href="#commander" data-flavour="Orange" style="--card-bg: #E8562F; --card-ink: #FFF6EA;">
+            <img src="assets/can-orange-cutout.png" alt="Canette Shoot Fruité Orange">
+            <div class="flavour-card-meta">
+              <h3 class="flavour-card-title">Orange</h3>
+              <p class="flavour-card-sub">Pressé à froid</p>
+            </div>
+          </a>
+
+          <a class="flavour-card reveal" href="#commander" data-flavour="Pastèque" style="--card-bg: #F07C8E; --card-ink: #5E1424;">
+            <img src="assets/can-pasteque-cutout.png" alt="Canette Shoot Fruité Pastèque">
+            <div class="flavour-card-meta">
+              <h3 class="flavour-card-title">Pastèque</h3>
+              <p class="flavour-card-sub">Frais &amp; désaltérant</p>
+            </div>
+          </a>
+
+          <a class="flavour-card reveal" href="#commander" data-flavour="Bissap" style="--card-bg: #9E1B32; --card-ink: #FFF6EA;">
+            <img src="assets/can-bissap-cutout.png" alt="Canette Shoot Fruité Bissap">
+            <div class="flavour-card-meta">
+              <h3 class="flavour-card-title">Bissap</h3>
+              <p class="flavour-card-sub">Fleurs d'hibiscus</p>
+            </div>
+          </a>
+
+          <a class="flavour-card reveal" href="#commander" data-flavour="Ananas au Gingembre" style="--card-bg: #D9B611; --card-ink: #3D2F00;">
+            <img src="assets/can-ananas-gingembre-cutout.png" alt="Canette Shoot Fruité Ananas au Gingembre">
+            <div class="flavour-card-meta">
+              <h3 class="flavour-card-title">Ananas Gingembre</h3>
+              <p class="flavour-card-sub">Touche épicée</p>
+            </div>
+          </a>
+
+          <a class="flavour-card reveal" href="#commander" data-flavour="Eau de Coco" style="--card-bg: #5DB35A; --card-ink: #0F3D17;">
+            <img src="assets/can-coco-cutout.png" alt="Canette Shoot Fruité Eau de Coco">
+            <div class="flavour-card-meta">
+              <h3 class="flavour-card-title">Eau de Coco</h3>
+              <p class="flavour-card-sub">Hydratation pure</p>
+            </div>
+          </a>
+
+          <a class="flavour-card reveal" href="#commander" data-flavour="Tamarin" style="--card-bg: #6B4226; --card-ink: #FFF6EA;">
+            <img src="assets/can-tamarin-cutout.png" alt="Canette Shoot Fruité Tamarin">
+            <div class="flavour-card-meta">
+              <h3 class="flavour-card-title">Tamarin</h3>
+              <p class="flavour-card-sub">Doux &amp; acidulé</p>
+            </div>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ -->
+    <section id="faq" class="section">
+      <div class="container faq-grid">
+        <div class="faq-left reveal">
+          <p class="eyebrow">FAQ</p>
+          <h2 class="display-lg">Vos questions.</h2>
+          <p class="lead" style="color: var(--color-ink-muted);">Autre chose ? Écrivez-nous sur WhatsApp, une vraie personne vous répond.</p>
+          <div class="faq-visual">
+            <img src="assets/can-coco-cutout.png" alt="Canette Shoot Fruité Eau de Coco">
+          </div>
+        </div>
+
+        <div class="faq-list reveal">
+          <div class="faq-item is-open">
+            <button class="faq-trigger" type="button" aria-expanded="true">
+              <span>Y a-t-il du sucre ajouté dans Shoot Fruité ?</span>
+              <span class="faq-plus" aria-hidden="true">+</span>
+            </button>
+            <div class="faq-panel">
+              <div class="faq-panel-inner">
+                <p class="faq-answer">Non. Zéro gramme de sucre ajouté. Les seuls sucres présents sont ceux naturellement contenus dans les fruits pressés au Bénin.</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button class="faq-trigger" type="button" aria-expanded="false">
+              <span>Les canettes contiennent-elles des conservateurs ?</span>
+              <span class="faq-plus" aria-hidden="true">+</span>
+            </button>
+            <div class="faq-panel">
+              <div class="faq-panel-inner">
+                <p class="faq-answer">Aucun conservateur, aucun colorant artificiel. La canette transparente laisse voir la couleur naturelle du jus.</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button class="faq-trigger" type="button" aria-expanded="false">
+              <span>Comment conserver les jus Shoot Fruité ?</span>
+              <span class="faq-plus" aria-hidden="true">+</span>
+            </button>
+            <div class="faq-panel">
+              <div class="faq-panel-inner">
+                <p class="faq-answer">À conserver au frais et à déguster bien glacé, directement à la canette ou dans un verre avec des glaçons.</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button class="faq-trigger" type="button" aria-expanded="false">
+              <span>Où se trouve la boutique à Cotonou ?</span>
+              <span class="faq-plus" aria-hidden="true">+</span>
+            </button>
+            <div class="faq-panel">
+              <div class="faq-panel-inner">
+                <p class="faq-answer">Retrouvez-nous à la boutique Shoot Fruité à Akpakpa (Cotonou, Bénin) ou sur nos stands lors des événements.</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button class="faq-trigger" type="button" aria-expanded="false">
+              <span>Peut-on commander pour un événement ou un bureau ?</span>
+              <span class="faq-plus" aria-hidden="true">+</span>
+            </button>
+            <div class="faq-panel">
+              <div class="faq-panel-inner">
+                <p class="faq-answer">Oui, nous préparons des packs et commandes sur mesure via WhatsApp au 01 90 56 29 46 ou par téléphone au 01 53 27 27 42.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Commander (#commander — fidèle au bandeau Newsletter Brio avec 2 canettes inclinées) -->
+    <section id="commander" class="order-section">
+      <img class="order-can order-can--left" id="order-can-left" src="assets/can-orange-cutout.png" alt="">
+      <img class="order-can order-can--right" id="order-can-right" src="assets/can-coco-cutout.png" alt="">
+      <div class="container order-inner reveal">
+        <p class="eyebrow">COMMANDE DIRECTE &amp; BOUTIQUE</p>
+        <h2 class="display-lg">Une envie de fruit ? Commandez en un message.</h2>
+        <p class="lead">Retrait à la boutique d'Akpakpa (Cotonou, Bénin) ou livraison. WhatsApp 01 90 56 29 46 · Appel 01 53 27 27 42.</p>
+
+        <form class="order-pill" id="order-form">
+          <select class="order-select" id="order-flavour" aria-label="Choisir votre parfum ou pack">
+            <option value="Pack Découverte (8 parfums)">Pack Découverte · 8 parfums</option>
+            <option value="Ananas au Gingembre">Ananas au Gingembre</option>
+            <option value="Fruit de la Passion">Fruit de la Passion</option>
+            <option value="Bissap">Bissap</option>
+            <option value="Pastèque">Pastèque</option>
+            <option value="Ananas">Ananas</option>
+            <option value="Eau de Coco">Eau de Coco</option>
+            <option value="Orange">Orange</option>
+            <option value="Tamarin">Tamarin</option>
+          </select>
+          <button class="btn-pill order-btn" type="submit">WhatsApp →</button>
+        </form>
+
+        <p class="order-note">Réponse rapide sur WhatsApp · Zéro spam.</p>
+
+        <div class="order-links">
+          <a href="tel:+2290153272742">Appeler le 01 53 27 27 42</a>
+          <a href="https://www.google.com/maps/search/?api=1&query=Akpakpa+Cotonou+Benin" target="_blank" rel="noopener">Itinéraire boutique Akpakpa →</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <img class="footer-logo" src="assets/logo-shoot-fruite.png" alt="Shoot Fruité" width="150" height="48">
+          <p class="footer-tagline">Jus 100 % naturels. Produits au Bénin.</p>
+        </div>
+        <div class="footer-cols">
+          <div class="footer-col">
+            <p class="eyebrow">NAVIGATION</p>
+            <a href="#range">La gamme</a>
+            <a href="#why">Pourquoi Shoot Fruité</a>
+            <a href="#faq">FAQ</a>
+            <a href="#commander">Commander</a>
+          </div>
+          <div class="footer-col">
+            <p class="eyebrow">BOUTIQUE</p>
+            <span>Akpakpa, Cotonou, Bénin</span>
+            <a href="https://wa.me/2290190562946" target="_blank" rel="noopener">WhatsApp : 01 90 56 29 46</a>
+            <a href="tel:+2290153272742">Appel : 01 53 27 27 42</a>
+            <a href="https://www.google.com/maps/search/?api=1&query=Akpakpa+Cotonou+Benin" target="_blank" rel="noopener">Itinéraire Google Maps →</a>
+          </div>
+          <div class="footer-col">
+            <p class="eyebrow">SOCIAL</p>
+            <a href="https://www.instagram.com/shootfruite" target="_blank" rel="noopener">Instagram @shootfruite</a>
+            <a href="https://www.tiktok.com/@shoot.fruit4" target="_blank" rel="noopener">TikTok @shoot.fruit4</a>
+          </div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© Shoot Fruité. Tous droits réservés.</span>
+        <div class="footer-discovery">
+          <a href="sitemap.xml">sitemap.xml</a>
+          <a href="sitemap.md">sitemap.md</a>
+          <a href="rss.xml">rss.xml</a>
+          <a href="llms.txt">llms.txt</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="app.js" defer></script>
+</body>
+</html>

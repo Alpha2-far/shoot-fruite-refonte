@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Shoot Fruité — Jus 100 % naturels du Bénin</title>
+    <link>https://shoot-fruite.vercel.app/</link>
+    <description>Gamme de 8 jus de fruits naturels en canette transparente, sans sucre ajouté ni conservateur, produits au Bénin.</description>
+    <language>fr</language>
+    <lastBuildDate>Tue, 22 Dec 2026 09:00:00 +0100</lastBuildDate>
+    <atom:link href="https://shoot-fruite.vercel.app/rss.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Ananas au Gingembre — Pur jus &amp; touche épicée</title>
+      <link>https://shoot-fruite.vercel.app/#range</link>
+      <guid>shoot-fruite-ananas-gingembre</guid>
+      <description>Jus d'ananas pressé au Bénin relevé d'une pointe de gingembre frais. 0 g de sucre ajouté.</description>
+    </item>
+    <item>
+      <title>Fruit de la Passion — Acidulé &amp; intense</title>
+      <link>https://shoot-fruite.vercel.app/#range</link>
+      <guid>shoot-fruite-passion</guid>
+      <description>Pur jus de fruit de la passion en canette transparente, sans conservateur.</description>
+    </item>
+    <item>
+      <title>Bissap — Fleurs d'hibiscus du Bénin</title>
+      <link>https://shoot-fruite.vercel.app/#range</link>
+      <guid>shoot-fruite-bissap</guid>
+      <description>Infusion naturelle de fleurs d'hibiscus, 100 % naturel et sans sucre ajouté.</description>
+    </item>
+    <item>
+      <title>Eau de Coco — Hydratation pure</title>
+      <link>https://shoot-fruite.vercel.app/#range</link>
+      <guid>shoot-fruite-coco</guid>
+      <description>Eau de coco fraîche et désaltérante mise en canette transparente.</description>
+    </item>
+  </channel>
+</rss>

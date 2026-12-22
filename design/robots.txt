@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://shoot-fruite.vercel.app/sitemap.xml
+# AI Discovery: llms.txt | sitemap.md | rss.xml
