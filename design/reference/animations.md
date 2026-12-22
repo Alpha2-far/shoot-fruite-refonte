@@ -27,7 +27,8 @@
 - **Mobile (`<= 809.98px`)** : liens remplacés par le bouton Menu ; l'ouverture du menu est à vérifier lors de l'intégration (non déclenchée par simple sélecteur `button` dans le DOM Framer).
 
 ### B. Hero interactif lié au scroll (`Range` + `Pin` / `Brio Stage`) — Paramètres exacts publiés par Framer
-- **Piste verticale (`Range`)** : **`6750px`** pour 6 saveurs (**`1125px` par saveur**) — *adaptation Shoot Fruité (8 saveurs) : `9000px` (`1125px × 8`) pour conserver exactement la même lenteur et fluidité de défilement*.
+- **Piste verticale (`Range`)** : **`6750px`** desktop (`6330px` mobile) pour 6 saveurs (**`1125px` desktop / `1055px` mobile par saveur**) — *adaptation Shoot Fruité (8 saveurs) : `9000px` desktop / `8440px` mobile*.
+- **Showcase Mobile (`390×844`)** : carte photo fruit en haut (`left: 18px; right: 18px; top: 86px; height: 320px; radius: 22px`), canette active chevauchant le bas droit de la carte (`rotate(-5deg)` + rotation `rotateY`), texte en bas (`bottom: 58px`) et points de navigation horizontaux en bas (`bottom: 20px`).
 - **Mécanisme de rotation de la canette sur Brio (mesuré dans le DOM)** :
   - Brio n'utilise ni `<canvas>` ni WebGL, mais une **sprite sheet 24 frames (`6 colonnes × 4 rangées`)** :
     - `background-size: 600% 400%`

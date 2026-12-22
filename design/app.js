@@ -206,12 +206,12 @@ const WHY_ITEMS = [
       let opacity = 1;
       let z = 1;
 
-      if (isShowcase && !isMobile) {
-        // Mode Showcase éditorial — coordonnées exactes publiées par Brio (canette à 47%, texte 4.5%, photo 55.5%)
+      if (isShowcase) {
+        // Mode Showcase éditorial (Desktop : canette à 47% ; Mobile : canette chevauchant le bas droit de la carte fruit)
         if (d === 0) {
-          x = -vw * 0.03;
-          y = 0;
-          scale = 1.02;
+          x = isMobile ? vw * 0.22 : -vw * 0.03;
+          y = isMobile ? -95 : 0;
+          scale = isMobile ? 0.92 : 1.02;
           rot = -5;
           opacity = 1;
           z = 6;
@@ -309,14 +309,6 @@ const WHY_ITEMS = [
 
   function stepScroll() {
     rafId = null;
-    if (window.innerWidth < 810) {
-      if (isShowcase) {
-        isShowcase = false;
-        heroSticky.classList.remove('is-showcase');
-        layoutCans();
-      }
-      return;
-    }
 
     smoothProgress += (targetProgress - smoothProgress) * 0.14;
     if (Math.abs(targetProgress - smoothProgress) > 0.0004) {

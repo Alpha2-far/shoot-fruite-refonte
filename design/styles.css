@@ -1172,13 +1172,14 @@ img {
   }
 
   .hero-track {
-    height: auto;
+    height: 8440px; /* 1055px par parfum × 8 — même rythme sticky mobile que Brio (6330px / 6) */
   }
 
   .hero-sticky {
-    position: relative;
+    position: sticky;
+    top: 0;
     height: 100svh;
-    min-height: 700px;
+    min-height: 680px;
     max-height: none;
     padding: 84px 16px 28px;
     gap: 12px;
@@ -1192,11 +1193,67 @@ img {
     top: -36px;
   }
 
-  .hero-showcase-info,
-  .hero-fruit-card,
-  .hero-side-dots,
+  /* Showcase mobile fidèle à Brio (carte fruit en haut, canette à droite, texte en bas, points horizontaux) */
+  .hero-fruit-card {
+    left: 18px;
+    right: 18px;
+    top: 86px;
+    width: auto;
+    height: min(38vh, 320px);
+    border-radius: 22px;
+  }
+
+  .hero-sticky.is-showcase .hero-fruit-card {
+    clip-path: inset(var(--fruit-clip, 0%) 0px 0px round 22px);
+  }
+
+  .hero-showcase-info {
+    left: 18px;
+    right: 18px;
+    width: auto;
+    top: auto;
+    bottom: 58px;
+    transform: translateY(14px);
+  }
+
+  .hero-sticky.is-showcase .hero-showcase-info {
+    transform: translateY(0);
+  }
+
+  .hero-showcase-eyebrow {
+    margin-bottom: 10px;
+  }
+
+  .hero-showcase-title {
+    font-size: clamp(44px, 12vw, 58px);
+  }
+
+  .hero-showcase-desc {
+    margin-top: 12px;
+    font-size: 16px;
+    line-height: 1.35;
+  }
+
+  .hero-showcase-badges {
+    padding-top: 14px;
+  }
+
   .hero-scroll-hint {
     display: none;
+  }
+
+  .hero-side-dots {
+    right: auto;
+    left: 50%;
+    top: auto;
+    bottom: 20px;
+    flex-direction: row;
+    gap: 10px;
+    transform: translateX(-50%) translateY(10px);
+  }
+
+  .hero-sticky.is-showcase .hero-side-dots {
+    transform: translateX(-50%) translateY(0);
   }
 
   .hero-bottom {
