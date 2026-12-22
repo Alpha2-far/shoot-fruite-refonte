@@ -1177,11 +1177,25 @@ img {
   }
 
   .hero-can {
-    height: clamp(220px, 34dvh, 290px);
+    top: 48%;
+    height: clamp(205px, 31dvh, 265px);
   }
 
   .hero-stage {
-    top: -28px;
+    top: -68px;
+  }
+
+  .hero-bottom {
+    gap: 12px;
+  }
+
+  .hero-brand-h1 {
+    font-size: 21px;
+    line-height: 1.15;
+  }
+
+  .hero-flavour-name {
+    font-size: 42px;
   }
 
   /* Showcase mobile fidèle à Brio (carte fruit en haut, canette à droite, texte en bas, points horizontaux) */
@@ -1283,7 +1297,7 @@ img {
   }
 
   .hero-flavour-name {
-    font-size: 46px;
+    font-size: 42px;
   }
 
   .hero-cta-wrap {
